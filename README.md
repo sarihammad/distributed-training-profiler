@@ -1,6 +1,6 @@
 # Distributed LLM Training Profiler
 
-Production-ready tooling for profiling and optimizing distributed deep learning training. The focus is NCCL communication, GPU idle time, and overlap strategies that improve multi-GPU efficiency.
+Tooling for profiling and optimizing distributed deep learning training. Implements NCCL communication, GPU idle time, and overlap strategies that improve multi-GPU efficiency.
 
 ## Scope
 
