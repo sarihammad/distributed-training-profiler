@@ -9,22 +9,6 @@ Production-ready tooling for profiling and optimizing distributed deep learning 
 - Apply bucketing, overlap, and mixed precision optimizations
 - Validate results with scaling studies and roofline analysis
 
-## Project Layout
-
-```
-./
-├── src/
-│   ├── models/
-│   ├── profiling/
-│   ├── optimization/
-│   └── train_ddp.py
-├── configs/
-├── scripts/
-├── tests/
-├── docker/
-├── requirements.txt
-└── README.md
-```
 
 ## Quick Start
 
